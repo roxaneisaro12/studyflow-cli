@@ -8,8 +8,8 @@
     "studyflow": "./bin/studyflow.js"
   },
   "scripts": {
-    "start": "node bin/studyflow.js",
-    "dev": "node --watch bin/studyflow.js",
+    "start": "node init && node bin/studyflow.js",
+    "dev": "node init && node --watch bin/studyflow.js",
     "format": "prettier --write ."
   },
   "engines": {
